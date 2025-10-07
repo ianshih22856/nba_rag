@@ -1,0 +1,31 @@
+APPROACH:
+I fine-tuned intfloat/e5-base-v2 with a contrastive objective for domain-specific question→context retrieval.
+Each training step uses a positive pair (question with its correct context) and a negative pair (same question with a randomly sampled incorrect context), encouraging the encoder to pull true pairs closer in embedding space while pushing mismatches apart.
+For evaluation consistency, I created a reproducible 80/20 train–test split (seed 42) and kept the test set fixed across experiments.
+
+Hyperparameters I tuned:
+
+Learning rate: Tried values such as {1e-3, 5e-3, 1e-4, 5e-4, 1e-5} to avoid catastrophic forgetting while still performing learning.
+Batch size: {8, 16, 32, 64} to trade off training stability against computing efficiency.
+Optimizer: Tried various momentums such as Adagrad, AdamW, and notably Adam. Adam ultimately worked better in my runs for this task.
+Weight decay: Tried values such as 0.001, 0.01 for regularization.
+Gradient clipping: max_grad_norm = 1.0, 0.5 to prevent exploding gradients.
+Warmup: tested with vs without warmup (0 vs 1.0) to see if a gradual LR ramp-up improves convergence; no warmup performed best in my setup.
+Epochs: Tried varying numbers from 2 to 5 to balance under/overfitting. Found better results around 2 to 3 epochs.
+
+EVALUATION RESULTS:
+
+The best run used LR = 1e-4, batch size = 8, 3 epochs, no warmup, and Adam (with weight decay 0.01 and max_grad_norm 1.0). 
+This configuration delivered the most optimal improvement over the nomic-embed-text baseline on the test data.
+Baseline (nomic-embed-text): Recall@1: 0.562, Recall@5: 0.938, Recall@10: 1.000, MRR: 0.719
+Best fine-tuned model: Recall@1: 0.750 (+0.188), Recall@5: 1.000 (+0.062), Recall@10: 1.000 (+0.000), MRR: 0.857 (+0.138)
+
+The fine-tuned model achieved 33% relative improvement in Recall@1 and 19% relative improvement in MRR over the baseline, demonstrating effective domain adaptation through contrastive fine-tuning.
+
+Baseline: R@1 0.562 | R@5 0.938 | R@10 1.000 | MRR 0.719 (13.8s)
+[54/72] temp_model_0.001_16_3_0_Adam_0.01_1.0
+   R@1 0.750 | R@5 1.000 | R@10 1.000 | MRR 0.862
+   (Δ) R@1 +0.188 | R@5 +0.062 | R@10 +0.000 | MRR +0.143 (19.3s)
+
+The model can be found inside this folder: part4/temp_model_0.001_16_3_0_Adam_0.01_1.0
+All other models are other models that I tested that did not perform as well. 

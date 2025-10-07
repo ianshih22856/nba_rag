@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Which team won the Kings vs Warriors In-Season Tournament game on November 28, 2023, and what was the final score?",
+    "pos": "The Sacramento Kings won 124-123.",
+    "neg": "The Cleveland Cavaliers won 118-110."
+  },
+  {
+    "question": "Who won Game 5 of the 2024 NBA Finals between the Mavericks and Celtics on June 17, 2024, and what was the final score?",
+    "pos": "The Boston Celtics won 106-88.",
+    "neg": "Yes — Nikola Jokić had 27 points, 20 rebounds, and 10 assists in a 101–99 Nuggets win."
+  },
+  {
+    "question": "Which team lost on October 25, 2023 between the Celtics and Knicks, and by how many?",
+    "pos": "The New York Knicks lost by 4; Boston won 108–104.",
+    "neg": "Yes — 31 points and 12 assists as the Pacers beat the Bucks 142–130."
+  },
+  {
+    "question": "Did Luka Dončić record a triple-double on March 11, 2024 vs the Bulls? Provide the numbers.",
+    "pos": "Yes — 27 points, 14 assists, and 12 rebounds in a 127–92 win.",
+    "neg": "Joel Embiid scored 70 for the 76ers and Karl-Anthony Towns scored 62 for the Timberwolves."
+  },
+  {
+    "question": "Did Luka Dončić record a triple-double in Mavericks vs Spurs on October 25, 2023? If so, what was his line?",
+    "pos": "Yes — 33 points, 14 rebounds and 10 assists in a 126–119 Dallas win.",
+    "neg": "The Oklahoma City Thunder won 124-104."
+  },
+  {
+    "question": "Who won the Lakers vs Pelicans Play-In game on April 16, 2024, and what was the final score?",
+    "pos": "The Los Angeles Lakers won 110-106.",
+    "neg": "The Boston Celtics won 155–104 over the Pacers."
+  },
+  {
+    "question": "On January 22, 2024, name the players who scored 60+ points across the league.",
+    "pos": "Joel Embiid scored 70 for the 76ers and Karl-Anthony Towns scored 62 for the Timberwolves.",
+    "neg": "Yes — Luka Dončić (33 points, 14 rebounds, 10 assists) in Mavericks 126–119 over the Spurs."
+  },
+  {
+    "question": "Who hit the go-ahead basket in Spurs at Suns on October 31, 2023, and how much time was left?",
+    "pos": "Keldon Johnson made the game-winning layup with 1.2 seconds remaining in a 115–114 Spurs victory.",
+    "neg": "Victor Wembanyama had the most points with 34."
+  },
+  {
+    "question": "Did anyone hand out ≥15 assists on Mar 17, 2024? Provide player, assists, and the final score.",
+    "pos": "Damian Lillard dished 16 in Bucks 140–129 over the Suns.",
+    "neg": "The New York Knicks lost by 4; Boston won 108–104."
+  },
+  {
+    "question": "Who won Game 4 of the Eastern Conference Finals between the Celtics and Pacers on May 27, 2024, and what was the final score?",
+    "pos": "The Boston Celtics won 105-102.",
+    "neg": "The Los Angeles Lakers won 110-106."
+  },
+  {
+    "question": "On Oct 25, 2023, did anyone post a 30+ point triple-double? Name the player and give the line.",
+    "pos": "Yes — Luka Dončić (33 points, 14 rebounds, 10 assists) in Mavericks 126–119 over the Spurs.",
+    "neg": "Tyrese Haliburton posted 31 points and 12 assists in Indiana’s 142–130 victory."
+  },
+  {
+    "question": "Who won the Thunder vs Heat game on January 10, 2024, and what was the score?",
+    "pos": "The Oklahoma City Thunder won 128-120.",
+    "neg": "Yes — Jalen Brunson scored 42 and the Knicks won 98–91."
+  },
+  {
+    "question": "Who led the Spurs in scoring in their game against the Nuggets on April 12, 2024?",
+    "pos": "Victor Wembanyama had the most points with 34.",
+    "neg": "The Oklahoma City Thunder won 124-104."
+  },
+  {
+    "question": "Despite Giannis exiting hurt on April 9, 2024, who won Bucks vs Celtics and what was the final?",
+    "pos": "Milwaukee won 104–91.",
+    "neg": "Joel Embiid scored 70 points in a 133–123 victory."
+  },
+  {
+    "question": "For Knicks vs 76ers on April 20, 2024, who led New York in scoring and how many did he have?",
+    "pos": "Jalen Brunson and Josh Hart tied for the team lead with 22 points each in a 111–104 win.",
+    "neg": "Yes — Luka Dončić (33 points, 14 rebounds, 10 assists) in Mavericks 126–119 over the Spurs."
+  },
+  {
+    "question": "Did Shai Gilgeous-Alexander score 40+ on November 18, 2023 against Golden State, and what was the outcome?",
+    "pos": "Yes—SGA scored 40 points and the Thunder beat the Warriors 130–123 in OT.",
+    "neg": "Yes — 33 points, 14 rebounds and 10 assists in a 126–119 Dallas win."
+  },
+  {
+    "question": "On Jan 3, 2024 against Milwaukee, did Tyrese Haliburton record at least 30 points and 10 assists? Add the final score.",
+    "pos": "Yes — 31 points and 12 assists as the Pacers beat the Bucks 142–130.",
+    "neg": "The Boston Celtics won 105-102."
+  },
+  {
+    "question": "Which team won Game 7 between the Cavaliers and Magic on May 5, 2024, and what was the final score?",
+    "pos": "The Cleveland Cavaliers won 106-94.",
+    "neg": "The Sacramento Kings won 124-123."
+  },
+  {
+    "question": "Bucks at Pacers on January 3, 2024 — which Pacer had 30+ points and 12+ assists?",
+    "pos": "Tyrese Haliburton posted 31 points and 12 assists in Indiana’s 142–130 victory.",
+    "neg": "The Boston Celtics won 106-88."
+  },
+  {
+    "question": "Who won the Cavaliers vs Warriors game on November 11, 2023, and what was the score?",
+    "pos": "The Cleveland Cavaliers won 118-110.",
+    "neg": "Yes — 33 points and 13 rebounds in a 112–107 Bucks win."
+  },
+  {
+    "question": "Who won the Thunder vs Bulls game on October 25, 2023, and what was the score?",
+    "pos": "The Oklahoma City Thunder won 124-104.",
+    "neg": "Yes — Luka Dončić (33 points, 14 rebounds, 10 assists) in Mavericks 126–119 over the Spurs."
+  },
+  {
+    "question": "Knicks at Kings on Mar 16, 2024: did New York have a 40-point scorer, and did they win?",
+    "pos": "Yes — Jalen Brunson scored 42 and the Knicks won 98–91.",
+    "neg": "Victor Wembanyama had the most points with 34."
+  },
+  {
+    "question": "Who won the Cavaliers vs 76ers game on March 29, 2024, and what was the final score?",
+    "pos": "The Cleveland Cavaliers won 117-114.",
+    "neg": "The New York Knicks lost by 4; Boston won 108–104."
+  },
+  {
+    "question": "Was there a 60-point game on Feb 3, 2024, and did that player’s team win?",
+    "pos": "Stephen Curry scored 60, but Golden State lost 141–134 (OT) to Atlanta.",
+    "neg": "Yes—Nikola Jokic posted 32 points, 15 assists, and 10 rebounds in the Nuggets’ 134–124 win over the Rockets."
+  },
+  {
+    "question": "Which team put up 150+ points on Nov 1, 2023, and what was the final?",
+    "pos": "The Boston Celtics won 155–104 over the Pacers.",
+    "neg": "The Cleveland Cavaliers won 118-110."
+  },
+  {
+    "question": "Did Giannis Antetokounmpo post a double-double against the Timberwolves on February 23, 2024? Include points and rebounds.",
+    "pos": "Yes — 33 points and 13 rebounds in a 112–107 Bucks win.",
+    "neg": "Stephen Curry scored 60, but Golden State lost 141–134 (OT) to Atlanta."
+  },
+  {
+    "question": "In Lakers–Nuggets on April 22, 2024 (Game 2), was there a triple-double? Provide the player and numbers.",
+    "pos": "Yes — Nikola Jokić had 27 points, 20 rebounds, and 10 assists in a 101–99 Nuggets win.",
+    "neg": "The Charlotte Hornets won 128-125."
+  },
+  {
+    "question": "On January 22, 2024, how many points did Joel Embiid score in the 76ers’ win over the Spurs?",
+    "pos": "Joel Embiid scored 70 points in a 133–123 victory.",
+    "neg": "Stephen Curry scored 60, but Golden State lost 141–134 (OT) to Atlanta."
+  },
+  {
+    "question": "Who logged at least 30 points and 15 assists in Bucks vs. Suns on March 17, 2024?",
+    "pos": "Damian Lillard had 31 points and 16 assists in Milwaukee’s 140–129 victory over Phoenix.",
+    "neg": "Yes—Nikola Jokic posted 32 points, 15 assists, and 10 rebounds in the Nuggets’ 134–124 win over the Rockets."
+  },
+  {
+    "question": "How many points did Luka Dončić score in the Dallas Mavericks' 148-143 win over the Atlanta Hawks on 1-26-24?",
+    "pos": "Luka Doncic scored 73 points.",
+    "neg": "Yes — Luka Dončić (33 points, 14 rebounds, 10 assists) in Mavericks 126–119 over the Spurs."
+  },
+  {
+    "question": "Which team won the Hornets vs Timberwolves game on January 22, 2024, and what was the score?",
+    "pos": "The Charlotte Hornets won 128-125.",
+    "neg": "Yes — 33 points and 13 rebounds in a 112–107 Bucks win."
+  },
+  {
+    "question": "Was there a 30+ points, 15+ assists performance on November 29, 2023?",
+    "pos": "Yes—Nikola Jokic posted 32 points, 15 assists, and 10 rebounds in the Nuggets’ 134–124 win over the Rockets.",
+    "neg": "Yes — Nikola Jokić had 27 points, 20 rebounds, and 10 assists in a 101–99 Nuggets win."
+  }
+]

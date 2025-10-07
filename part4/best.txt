@@ -1,0 +1,35 @@
+  "best_params": {
+    "lr": 1e-05,
+    "batch_size": 64,
+    "epochs": 3,
+    "warmup_ratio": 0.1,
+    "optimizer": "Adam",
+    "recall_1": 0.8125,
+    "mrr": 0.8736979166666667
+  },
+  "best_params": {
+    "lr": 0.0001,
+    "batch_size": 16,
+    "epochs": 2,
+    "warmup_ratio": 0.1,
+    "optimizer": "Adam",
+    "recall_1": 0.8125,
+    "mrr": 0.8838541666666666
+  },
+  "best_params": {
+    "lr": 0.001,
+    "batch_size": 16,
+    "epochs": 2,
+    "warmup_ratio": 0,
+    "optimizer": "Adam",
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "recall_1": 0.8125,
+    "mrr": 0.8916666666666666
+  },
+output_path=f'./temp_model_{lr}_{batch_size}_{epochs}_{warmup_ratio}_{optimizer}_{weight_decay}_{max_grad_norm}'
+
+Baseline: R@1 0.562 | R@5 0.938 | R@10 1.000 | MRR 0.719 (13.8s)
+[54/72] temp_model_0.001_16_3_0_Adam_0.01_1.0
+   R@1 0.750 | R@5 1.000 | R@10 1.000 | MRR 0.862
+   (Δ) R@1 +0.188 | R@5 +0.062 | R@10 +0.000 | MRR +0.143 (19.3s)

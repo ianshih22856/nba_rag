@@ -1,0 +1,452 @@
+[
+  {
+    "answer": "{\"id\": \"1\", \"points\": \"122\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"0\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300087
+      },
+      {
+        "table": "game_details",
+        "id": 22300060
+      },
+      {
+        "table": "game_details",
+        "id": 22300126
+      },
+      {
+        "table": "game_details",
+        "id": 22300632
+      },
+      {
+        "table": "game_details",
+        "id": 22400619
+      },
+      {
+        "table": "game_details",
+        "id": 22400957
+      },
+      {
+        "table": "game_details",
+        "id": 22300108
+      },
+      {
+        "table": "game_details",
+        "id": 22400805
+      },
+      {
+        "table": "game_details",
+        "id": 22400492
+      },
+      {
+        "table": "game_details",
+        "id": 22300096
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"2\", \"winner\": \"Thunder\", \"score\": \"113-105\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"22400452\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22400452
+      },
+      {
+        "table": "game_details",
+        "id": 22400826
+      },
+      {
+        "table": "game_details",
+        "id": 22300664
+      },
+      {
+        "table": "game_details",
+        "id": 22300451
+      },
+      {
+        "table": "game_details",
+        "id": 22400578
+      },
+      {
+        "table": "game_details",
+        "id": 22300599
+      },
+      {
+        "table": "game_details",
+        "id": 22400367
+      },
+      {
+        "table": "game_details",
+        "id": 22400820
+      },
+      {
+        "table": "game_details",
+        "id": 22300411
+      },
+      {
+        "table": "game_details",
+        "id": 22400406
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"3\", \"winner\": \"Nuggets\", \"score\": \"120-114\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"22300402\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300402
+      },
+      {
+        "table": "game_details",
+        "id": 22300257
+      },
+      {
+        "table": "game_details",
+        "id": 22300403
+      },
+      {
+        "table": "game_details",
+        "id": 22301215
+      },
+      {
+        "table": "game_details",
+        "id": 22300280
+      },
+      {
+        "table": "game_details",
+        "id": 22300399
+      },
+      {
+        "table": "game_details",
+        "id": 22300348
+      },
+      {
+        "table": "game_details",
+        "id": 22300169
+      },
+      {
+        "table": "game_details",
+        "id": 22300425
+      },
+      {
+        "table": "game_details",
+        "id": 22300123
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"4\", \"player_name\": \"\", \"points\": \"40\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"0\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300403
+      },
+      {
+        "table": "game_details",
+        "id": 22300389
+      },
+      {
+        "table": "game_details",
+        "id": 22300646
+      },
+      {
+        "table": "game_details",
+        "id": 22300448
+      },
+      {
+        "table": "game_details",
+        "id": 22300373
+      },
+      {
+        "table": "game_details",
+        "id": 22300446
+      },
+      {
+        "table": "game_details",
+        "id": 22400629
+      },
+      {
+        "table": "game_details",
+        "id": 22300938
+      },
+      {
+        "table": "game_details",
+        "id": 22300343
+      },
+      {
+        "table": "game_details",
+        "id": 22400620
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"5\", \"player_name\": \"Luka Don\\u00ei\\u0107i\\u0213\", \"points\": \"73\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"234669634\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300061
+      },
+      {
+        "table": "game_details",
+        "id": 22300076
+      },
+      {
+        "table": "game_details",
+        "id": 22300100
+      },
+      {
+        "table": "game_details",
+        "id": 22300111
+      },
+      {
+        "table": "game_details",
+        "id": 22300127
+      },
+      {
+        "table": "game_details",
+        "id": 22300634
+      },
+      {
+        "table": "game_details",
+        "id": 22400280
+      },
+      {
+        "table": "game_details",
+        "id": 22300844
+      },
+      {
+        "table": "game_details",
+        "id": 22400670
+      },
+      {
+        "table": "game_details",
+        "id": 22400242
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"6\", \"player_name\": \"\", \"points\": \"11\", \"rebounds\": \"10\", \"assists\": \"10\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"0\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22400445
+      },
+      {
+        "table": "game_details",
+        "id": 22400298
+      },
+      {
+        "table": "game_details",
+        "id": 22300524
+      },
+      {
+        "table": "game_details",
+        "id": 22300922
+      },
+      {
+        "table": "game_details",
+        "id": 22300949
+      },
+      {
+        "table": "game_details",
+        "id": 22400148
+      },
+      {
+        "table": "game_details",
+        "id": 22301154
+      },
+      {
+        "table": "game_details",
+        "id": 22300995
+      },
+      {
+        "table": "game_details",
+        "id": 22300812
+      },
+      {
+        "table": "game_details",
+        "id": 22400238
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"7\", \"player_name\": \"LeBron James\", \"points\": \"27\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"0\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300061
+      },
+      {
+        "table": "game_details",
+        "id": 22300076
+      },
+      {
+        "table": "game_details",
+        "id": 22300100
+      },
+      {
+        "table": "game_details",
+        "id": 22300111
+      },
+      {
+        "table": "game_details",
+        "id": 22300127
+      },
+      {
+        "table": "game_details",
+        "id": 22300662
+      },
+      {
+        "table": "game_details",
+        "id": 22300163
+      },
+      {
+        "table": "game_details",
+        "id": 22300618
+      },
+      {
+        "table": "game_details",
+        "id": 22300475
+      },
+      {
+        "table": "game_details",
+        "id": 22300577
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"8\", \"player_name\": \"\", \"points\": \"29\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"0\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22400285
+      },
+      {
+        "table": "game_details",
+        "id": 22400691
+      },
+      {
+        "table": "game_details",
+        "id": 22300760
+      },
+      {
+        "table": "game_details",
+        "id": 22301153
+      },
+      {
+        "table": "game_details",
+        "id": 22400140
+      },
+      {
+        "table": "game_details",
+        "id": 22400574
+      },
+      {
+        "table": "game_details",
+        "id": 22400509
+      },
+      {
+        "table": "game_details",
+        "id": 22300324
+      },
+      {
+        "table": "game_details",
+        "id": 22300724
+      },
+      {
+        "table": "game_details",
+        "id": 22401052
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"9\", \"player_name\": \"Victor Wembanyama\", \"points\": \"15\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"0\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300073
+      },
+      {
+        "table": "game_details",
+        "id": 22300083
+      },
+      {
+        "table": "game_details",
+        "id": 22300099
+      },
+      {
+        "table": "game_details",
+        "id": 22300113
+      },
+      {
+        "table": "game_details",
+        "id": 22300131
+      },
+      {
+        "table": "game_details",
+        "id": 22300515
+      },
+      {
+        "table": "game_details",
+        "id": 22300106
+      },
+      {
+        "table": "game_details",
+        "id": 22300472
+      },
+      {
+        "table": "game_details",
+        "id": 22300501
+      },
+      {
+        "table": "game_details",
+        "id": 22300666
+      }
+    ]
+  },
+  {
+    "answer": "{\"id\": \"10\", \"player_name\": \"Shai Gilgeous-Alexander\", \"points\": \"40\", \"evidence\": [{\"table\": \"game_details\", \"id\": \"22300435\"}]}",
+    "evidence": [
+      {
+        "table": "game_details",
+        "id": 22300931
+      },
+      {
+        "table": "game_details",
+        "id": 22301151
+      },
+      {
+        "table": "game_details",
+        "id": 22300668
+      },
+      {
+        "table": "game_details",
+        "id": 22300663
+      },
+      {
+        "table": "game_details",
+        "id": 22300722
+      },
+      {
+        "table": "game_details",
+        "id": 22300379
+      },
+      {
+        "table": "game_details",
+        "id": 22300105
+      },
+      {
+        "table": "game_details",
+        "id": 22300448
+      },
+      {
+        "table": "game_details",
+        "id": 22300435
+      },
+      {
+        "table": "game_details",
+        "id": 22301134
+      }
+    ]
+  }
+]

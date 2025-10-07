@@ -1,0 +1,1234 @@
+{
+  "baseline": {
+    "recall_1": 0.5625,
+    "recall_5": 0.9375,
+    "recall_10": 1.0,
+    "mrr": 0.7192708333333333
+  },
+  "models": [
+    {
+      "model": "temp_model_0.0001_16_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.828125
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.1088541666666667
+      },
+      "seconds": 21.06
+    },
+    {
+      "model": "temp_model_0.0001_16_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5625,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.750297619047619
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.031026785714285743
+      },
+      "seconds": 19.12
+    },
+    {
+      "model": "temp_model_0.0001_16_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.59375,
+        "recall_5": 0.9375,
+        "recall_10": 1.0,
+        "mrr": 0.7625868055555556
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.03125,
+        "recall_5": 0.0,
+        "recall_10": 0.0,
+        "mrr": 0.043315972222222276
+      },
+      "seconds": 18.39
+    },
+    {
+      "model": "temp_model_0.0001_16_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.7901041666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.0708333333333333
+      },
+      "seconds": 18.77
+    },
+    {
+      "model": "temp_model_0.0001_16_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.71875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8463541666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.15625,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.12708333333333333
+      },
+      "seconds": 18.9
+    },
+    {
+      "model": "temp_model_0.0001_16_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5625,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7591145833333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.039843749999999956
+      },
+      "seconds": 18.7
+    },
+    {
+      "model": "temp_model_0.0001_16_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.71875,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.83203125
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.15625,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.1127604166666667
+      },
+      "seconds": 18.59
+    },
+    {
+      "model": "temp_model_0.0001_16_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_16_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5625,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7492559523809523
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.029985119047619024
+      },
+      "seconds": 19.4
+    },
+    {
+      "model": "temp_model_0.0001_32_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 0.9375,
+        "recall_10": 1.0,
+        "mrr": 0.7831101190476191
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": 0.0,
+        "recall_10": 0.0,
+        "mrr": 0.06383928571428577
+      },
+      "seconds": 19.45
+    },
+    {
+      "model": "temp_model_0.0001_32_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.75,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8541666666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.1875,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.13489583333333333
+      },
+      "seconds": 19.37
+    },
+    {
+      "model": "temp_model_0.0001_32_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8239583333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.10468750000000004
+      },
+      "seconds": 19.16
+    },
+    {
+      "model": "temp_model_0.0001_32_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.75,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.8508184523809523
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.1875,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.13154761904761902
+      },
+      "seconds": 19.74
+    },
+    {
+      "model": "temp_model_0.0001_32_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.8208333333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.1015625
+      },
+      "seconds": 18.66
+    },
+    {
+      "model": "temp_model_0.0001_32_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8307291666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.11145833333333333
+      },
+      "seconds": 18.73
+    },
+    {
+      "model": "temp_model_0.0001_32_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.7927083333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.07343750000000004
+      },
+      "seconds": 19.06
+    },
+    {
+      "model": "temp_model_0.0001_32_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_32_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.7942708333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.07499999999999996
+      },
+      "seconds": 18.82
+    },
+    {
+      "model": "temp_model_0.0001_8_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5,
+        "recall_5": 0.9375,
+        "recall_10": 1.0,
+        "mrr": 0.6872767857142857
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.0625,
+        "recall_5": 0.0,
+        "recall_10": 0.0,
+        "mrr": -0.03199404761904756
+      },
+      "seconds": 19.77
+    },
+    {
+      "model": "temp_model_0.0001_8_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.53125,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7362847222222222
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.03125,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.017013888888888884
+      },
+      "seconds": 18.99
+    },
+    {
+      "model": "temp_model_0.0001_8_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.59375,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7364583333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.03125,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.017187500000000022
+      },
+      "seconds": 19.17
+    },
+    {
+      "model": "temp_model_0.0001_8_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.71875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8369791666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.15625,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.1177083333333333
+      },
+      "seconds": 19.09
+    },
+    {
+      "model": "temp_model_0.0001_8_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.75,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8567708333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.1875,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.13749999999999996
+      },
+      "seconds": 19.04
+    },
+    {
+      "model": "temp_model_0.0001_8_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.75,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.8541666666666667
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.1875,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.13489583333333344
+      },
+      "seconds": 22.04
+    },
+    {
+      "model": "temp_model_0.0001_8_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.75,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.8494791666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.1875,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.13020833333333326
+      },
+      "seconds": 23.03
+    },
+    {
+      "model": "temp_model_0.0001_8_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0001_8_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.8185763888888888
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.09930555555555554
+      },
+      "seconds": 21.7
+    },
+    {
+      "model": "temp_model_0.0005_16_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.34375,
+        "recall_5": 0.84375,
+        "recall_10": 1.0,
+        "mrr": 0.5712673611111111
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.21875,
+        "recall_5": -0.09375,
+        "recall_10": 0.0,
+        "mrr": -0.1480034722222222
+      },
+      "seconds": 22.19
+    },
+    {
+      "model": "temp_model_0.0005_16_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.59375,
+        "recall_5": 0.9375,
+        "recall_10": 1.0,
+        "mrr": 0.754203869047619
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.03125,
+        "recall_5": 0.0,
+        "recall_10": 0.0,
+        "mrr": 0.03493303571428574
+      },
+      "seconds": 22.53
+    },
+    {
+      "model": "temp_model_0.0005_16_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5625,
+        "recall_5": 0.8125,
+        "recall_10": 1.0,
+        "mrr": 0.6854910714285714
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0,
+        "recall_5": -0.125,
+        "recall_10": 0.0,
+        "mrr": -0.03377976190476195
+      },
+      "seconds": 23.13
+    },
+    {
+      "model": "temp_model_0.0005_16_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.8072916666666667
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.08802083333333344
+      },
+      "seconds": 22.61
+    },
+    {
+      "model": "temp_model_0.0005_16_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.40625,
+        "recall_5": 0.75,
+        "recall_10": 1.0,
+        "mrr": 0.5416170634920635
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.15625,
+        "recall_5": -0.1875,
+        "recall_10": 0.0,
+        "mrr": -0.1776537698412698
+      },
+      "seconds": 22.83
+    },
+    {
+      "model": "temp_model_0.0005_16_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.65625,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.796875
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.09375,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.0776041666666667
+      },
+      "seconds": 21.97
+    },
+    {
+      "model": "temp_model_0.0005_16_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5,
+        "recall_5": 0.90625,
+        "recall_10": 1.0,
+        "mrr": 0.6415302579365079
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.0625,
+        "recall_5": -0.03125,
+        "recall_10": 0.0,
+        "mrr": -0.07774057539682544
+      },
+      "seconds": 22.96
+    },
+    {
+      "model": "temp_model_0.0005_16_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_16_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.65625,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.7994791666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.09375,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.08020833333333333
+      },
+      "seconds": 21.56
+    },
+    {
+      "model": "temp_model_0.0005_32_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 0.875,
+        "recall_10": 1.0,
+        "mrr": 0.7250868055555556
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": -0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.005815972222222299
+      },
+      "seconds": 21.39
+    },
+    {
+      "model": "temp_model_0.0005_32_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.53125,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7388392857142857
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.03125,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.019568452380952395
+      },
+      "seconds": 22.41
+    },
+    {
+      "model": "temp_model_0.0005_32_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.59375,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7536458333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.03125,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.034375000000000044
+      },
+      "seconds": 21.16
+    },
+    {
+      "model": "temp_model_0.0005_32_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5625,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7479166666666667
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.02864583333333337
+      },
+      "seconds": 21.98
+    },
+    {
+      "model": "temp_model_0.0005_32_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7571180555555556
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.037847222222222254
+      },
+      "seconds": 22.92
+    },
+    {
+      "model": "temp_model_0.0005_32_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8255208333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.10624999999999996
+      },
+      "seconds": 22.43
+    },
+    {
+      "model": "temp_model_0.0005_32_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5625,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.711235119047619
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": -0.008035714285714257
+      },
+      "seconds": 22.24
+    },
+    {
+      "model": "temp_model_0.0005_32_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_32_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 0.9375,
+        "recall_10": 1.0,
+        "mrr": 0.78125
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": 0.0,
+        "recall_10": 0.0,
+        "mrr": 0.061979166666666696
+      },
+      "seconds": 22.01
+    },
+    {
+      "model": "temp_model_0.0005_8_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.3125,
+        "recall_5": 0.8125,
+        "recall_10": 1.0,
+        "mrr": 0.527517361111111
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.25,
+        "recall_5": -0.125,
+        "recall_10": 0.0,
+        "mrr": -0.19175347222222228
+      },
+      "seconds": 18.82
+    },
+    {
+      "model": "temp_model_0.0005_8_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.59375,
+        "recall_5": 0.9375,
+        "recall_10": 1.0,
+        "mrr": 0.7414434523809524
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.03125,
+        "recall_5": 0.0,
+        "recall_10": 0.0,
+        "mrr": 0.022172619047619135
+      },
+      "seconds": 19.13
+    },
+    {
+      "model": "temp_model_0.0005_8_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.46875,
+        "recall_5": 0.78125,
+        "recall_10": 1.0,
+        "mrr": 0.603373015873016
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.09375,
+        "recall_5": -0.15625,
+        "recall_10": 0.0,
+        "mrr": -0.11589781746031735
+      },
+      "seconds": 19.27
+    },
+    {
+      "model": "temp_model_0.0005_8_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.6875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8098958333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.125,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.09062499999999996
+      },
+      "seconds": 19.15
+    },
+    {
+      "model": "temp_model_0.0005_8_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.03125,
+        "recall_5": 0.46875,
+        "recall_10": 1.0,
+        "mrr": 0.23671875
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.53125,
+        "recall_5": -0.46875,
+        "recall_10": 0.0,
+        "mrr": -0.4825520833333333
+      },
+      "seconds": 18.92
+    },
+    {
+      "model": "temp_model_0.0005_8_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.59375,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.7302083333333333
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.03125,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.010937500000000044
+      },
+      "seconds": 19.42
+    },
+    {
+      "model": "temp_model_0.0005_8_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.28125,
+        "recall_5": 0.71875,
+        "recall_10": 1.0,
+        "mrr": 0.4861359126984127
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.28125,
+        "recall_5": -0.21875,
+        "recall_10": 0.0,
+        "mrr": -0.23313492063492058
+      },
+      "seconds": 19.43
+    },
+    {
+      "model": "temp_model_0.0005_8_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.0005_8_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.625,
+        "recall_5": 0.96875,
+        "recall_10": 1.0,
+        "mrr": 0.7700892857142858
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0625,
+        "recall_5": 0.03125,
+        "recall_10": 0.0,
+        "mrr": 0.050818452380952506
+      },
+      "seconds": 19.41
+    },
+    {
+      "model": "temp_model_0.001_16_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.15625,
+        "recall_10": 1.0,
+        "mrr": 0.13971974206349205
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.78125,
+        "recall_10": 0.0,
+        "mrr": -0.5795510912698413
+      },
+      "seconds": 20.27
+    },
+    {
+      "model": "temp_model_0.001_16_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.75,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.859375
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.1875,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.1401041666666667
+      },
+      "seconds": 19.05
+    },
+    {
+      "model": "temp_model_0.001_16_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.1875,
+        "recall_5": 0.6875,
+        "recall_10": 1.0,
+        "mrr": 0.3816592261904762
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.375,
+        "recall_5": -0.25,
+        "recall_10": 0.0,
+        "mrr": -0.3376116071428571
+      },
+      "seconds": 18.7
+    },
+    {
+      "model": "temp_model_0.001_16_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.71875,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.84375
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.15625,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.1244791666666667
+      },
+      "seconds": 18.9
+    },
+    {
+      "model": "temp_model_0.001_16_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.09375,
+        "recall_10": 1.0,
+        "mrr": 0.12984871031746031
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.84375,
+        "recall_10": 0.0,
+        "mrr": -0.5894221230158729
+      },
+      "seconds": 19.48
+    },
+    {
+      "model": "temp_model_0.001_16_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.75,
+        "recall_5": 1.0,
+        "recall_10": 1.0,
+        "mrr": 0.8619791666666666
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.1875,
+        "recall_5": 0.0625,
+        "recall_10": 0.0,
+        "mrr": 0.14270833333333333
+      },
+      "seconds": 19.34
+    },
+    {
+      "model": "temp_model_0.001_16_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.125,
+        "recall_5": 0.84375,
+        "recall_10": 1.0,
+        "mrr": 0.33810763888888884
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.4375,
+        "recall_5": -0.09375,
+        "recall_10": 0.0,
+        "mrr": -0.38116319444444446
+      },
+      "seconds": 18.88
+    },
+    {
+      "model": "temp_model_0.001_16_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.5625,
+        "recall_5": 0.875,
+        "recall_10": 1.0,
+        "mrr": 0.6862847222222221
+      },
+      "improvement_vs_baseline": {
+        "recall_1": 0.0,
+        "recall_5": -0.0625,
+        "recall_10": 0.0,
+        "mrr": -0.03298611111111116
+      },
+      "seconds": 19.42
+    },
+    {
+      "model": "temp_model_0.001_16_5_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_5_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0625,
+        "recall_5": 0.125,
+        "recall_10": 1.0,
+        "mrr": 0.18271329365079364
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5,
+        "recall_5": -0.8125,
+        "recall_10": 0.0,
+        "mrr": -0.5365575396825397
+      },
+      "seconds": 19.23
+    },
+    {
+      "model": "temp_model_0.001_16_5_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_5_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.25,
+        "recall_5": 0.625,
+        "recall_10": 1.0,
+        "mrr": 0.411061507936508
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.3125,
+        "recall_5": -0.3125,
+        "recall_10": 0.0,
+        "mrr": -0.30820932539682533
+      },
+      "seconds": 18.97
+    },
+    {
+      "model": "temp_model_0.001_16_5_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_5_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.03125,
+        "recall_5": 0.25,
+        "recall_10": 1.0,
+        "mrr": 0.1984499007936508
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.53125,
+        "recall_5": -0.6875,
+        "recall_10": 0.0,
+        "mrr": -0.5208209325396825
+      },
+      "seconds": 19.29
+    },
+    {
+      "model": "temp_model_0.001_16_5_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.001_16_5_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.15625,
+        "recall_5": 0.625,
+        "recall_10": 1.0,
+        "mrr": 0.36987847222222225
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.40625,
+        "recall_5": -0.3125,
+        "recall_10": 0.0,
+        "mrr": -0.34939236111111105
+      },
+      "seconds": 19.09
+    },
+    {
+      "model": "temp_model_0.005_16_2_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_2_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.1875,
+        "recall_10": 1.0,
+        "mrr": 0.1517485119047619
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.75,
+        "recall_10": 0.0,
+        "mrr": -0.5675223214285714
+      },
+      "seconds": 19.7
+    },
+    {
+      "model": "temp_model_0.005_16_2_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_2_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.03125,
+        "recall_5": 0.40625,
+        "recall_10": 1.0,
+        "mrr": 0.25531994047619044
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.53125,
+        "recall_5": -0.53125,
+        "recall_10": 0.0,
+        "mrr": -0.46395089285714286
+      },
+      "seconds": 22.54
+    },
+    {
+      "model": "temp_model_0.005_16_2_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_2_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.0,
+        "recall_10": 1.0,
+        "mrr": 0.1066344246031746
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.9375,
+        "recall_10": 0.0,
+        "mrr": -0.6126364087301587
+      },
+      "seconds": 22.58
+    },
+    {
+      "model": "temp_model_0.005_16_2_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_2_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.03125,
+        "recall_5": 0.03125,
+        "recall_10": 1.0,
+        "mrr": 0.15998263888888886
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.53125,
+        "recall_5": -0.90625,
+        "recall_10": 0.0,
+        "mrr": -0.5592881944444444
+      },
+      "seconds": 22.55
+    },
+    {
+      "model": "temp_model_0.005_16_3_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_3_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.3125,
+        "recall_10": 1.0,
+        "mrr": 0.19441964285714286
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.625,
+        "recall_10": 0.0,
+        "mrr": -0.5248511904761904
+      },
+      "seconds": 22.74
+    },
+    {
+      "model": "temp_model_0.005_16_3_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_3_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0625,
+        "recall_5": 0.34375,
+        "recall_10": 1.0,
+        "mrr": 0.23458581349206348
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5,
+        "recall_5": -0.59375,
+        "recall_10": 0.0,
+        "mrr": -0.4846850198412698
+      },
+      "seconds": 23.11
+    },
+    {
+      "model": "temp_model_0.005_16_3_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_3_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.28125,
+        "recall_5": 0.34375,
+        "recall_10": 1.0,
+        "mrr": 0.37724454365079363
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.28125,
+        "recall_5": -0.59375,
+        "recall_10": 0.0,
+        "mrr": -0.3420262896825397
+      },
+      "seconds": 22.57
+    },
+    {
+      "model": "temp_model_0.005_16_3_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_3_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.03125,
+        "recall_5": 0.40625,
+        "recall_10": 1.0,
+        "mrr": 0.21555059523809522
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.53125,
+        "recall_5": -0.53125,
+        "recall_10": 0.0,
+        "mrr": -0.5037202380952381
+      },
+      "seconds": 22.34
+    },
+    {
+      "model": "temp_model_0.005_16_5_0_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_5_0_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.1875,
+        "recall_10": 1.0,
+        "mrr": 0.14260912698412698
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.75,
+        "recall_10": 0.0,
+        "mrr": -0.5766617063492063
+      },
+      "seconds": 22.53
+    },
+    {
+      "model": "temp_model_0.005_16_5_0_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_5_0_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.03125,
+        "recall_5": 0.4375,
+        "recall_10": 1.0,
+        "mrr": 0.24441964285714285
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.53125,
+        "recall_5": -0.5,
+        "recall_10": 0.0,
+        "mrr": -0.47485119047619045
+      },
+      "seconds": 22.98
+    },
+    {
+      "model": "temp_model_0.005_16_5_1_AdamW_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_5_1_AdamW_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.21875,
+        "recall_10": 1.0,
+        "mrr": 0.14872271825396824
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.71875,
+        "recall_10": 0.0,
+        "mrr": -0.5705481150793651
+      },
+      "seconds": 21.7
+    },
+    {
+      "model": "temp_model_0.005_16_5_1_Adam_0.01_1.0",
+      "path": "C:\\Users\\iansh\\Projects\\okc\\applied-ai-engineer-intern-technical-project-deadline-10-7-ianshih22856\\part4\\temp_model_0.005_16_5_1_Adam_0.01_1.0",
+      "metrics": {
+        "recall_1": 0.0,
+        "recall_5": 0.4375,
+        "recall_10": 1.0,
+        "mrr": 0.19636656746031744
+      },
+      "improvement_vs_baseline": {
+        "recall_1": -0.5625,
+        "recall_5": -0.5,
+        "recall_10": 0.0,
+        "mrr": -0.5229042658730159
+      },
+      "seconds": 22.89
+    }
+  ]
+}

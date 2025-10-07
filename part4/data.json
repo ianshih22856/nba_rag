@@ -1,0 +1,642 @@
+[
+  {
+    "question": "Who won the Kings vs Suns game on April 13, 2025?",
+    "context": "The Suns won the game with a final score of 98-109."
+  },
+  {
+    "question": "What was the final score of the Timberwolves vs Grizzlies game on April 10, 2025?",
+    "context": "The final score was Timberwolves 141, Grizzlies 125."
+  },
+  {
+    "question": "How many points did the Warriors score against the Sacramento Kings on October 27, 2023?",
+    "context": "The Warriors scored 122 points."
+  },
+  {
+    "question": "Which team won the 2024 New Year's Eve game between the Thunder and Timberwolves, and what was the final score?",
+    "context": "The Oklahoma City Thunder defeated the Minnesota Timberwolves 113-105."
+  },
+  {
+    "question": "Which player had the most rebounds in the Lakers vs Heat game on December 4, 2024, and how many did he have?",
+    "context": "Bam Adebayo had the most rebounds with 10."
+  },
+  {
+    "question": "Which team lost the game on 12/30/23 between Dallas and Golden State?",
+    "context": "Warriors lost the game."
+  },
+  {
+    "question": "What was Nikola Jokic's points and rebounds in the Denver vs San Antonio game on April 12, 2024?",
+    "context": "Jokic had 22 points and 12 rebounds."
+  },
+  {
+    "question": "Who led the Spurs in scoring in their game against the Nuggets on April 12, 2024?",
+    "context": "Victor Wembanyama had the most points with 34."
+  },
+  {
+    "question": "What was the final score in the game between the Clippers and Suns on April 9, 2024?",
+    "context": "The final score was Clippers 105, Suns 92."
+  },
+  {
+    "question": "Who had the most assists in the game between the Clippers and Suns on April 9, 2024?",
+    "context": "Russell Westbrook had the most assists with 15."
+  },
+  {
+    "question": "On April 12, 2024, in Raptors versus Heat, how many points did Jimmy Butler score?",
+    "context": "Jimmy Butler scored 14 points."
+  },
+  {
+    "question": "How many points did LeBron James score in the LA Lakers' 140-132 victory over the Rockets on January 16, 2023?",
+    "context": "Lebron James scored 48 points."
+  },
+  {
+    "question": "Who was the leading scorer in the Thunder's 101-99 win over the Nuggets on 01-22-23?",
+    "context": "Shai Gilgeous-Alexander led the scoring with 34 points."
+  },
+  {
+    "question": "Which team lost the game on 01/23/23 between Boston and Orlando, and what was the score?",
+    "context": "Boston lost the game with a final score of 98-113."
+  },
+  {
+    "question": "In the 2023 season, which player had 12 assists on January 23 in the Hawks vs Bulls game.",
+    "context": "Trae Young had 12 assists in the Hawks versus Bulls game on January 23, 2023."
+  },
+  {
+    "question": "In the game between the LA Lakers and the LA Clippers on January 24, 2023, who won the game?",
+    "context": "The LA Clippers won the game."
+  },
+  {
+    "question": "How many points did Anthony Edwards score in the Wolves' 140-132 victory over the Pelicans on January 25, 2023?",
+    "context": "Anthony Edwards scored 37 points."
+  },
+  {
+    "question": "In the game between GSW and the OKC on January 30, 2023, who won and what was the score?",
+    "context": "The Golden State Warriors won the game with a final score of 128-120."
+  },
+  {
+    "question": "How many points did Steph Curry score in Golden State's victory against Oklahoma City on 01/30/23?",
+    "context": "Steph Curry scored 38 points."
+  },
+  {
+    "question": "How many points did Luka Dončić score in the Dallas Mavericks' 148-143 win over the Atlanta Hawks on 1-26-24?",
+    "context": "Luka Doncic scored 73 points."
+  },
+  {
+    "question": "Who won the Lakers vs Pacers game on December 9, 2023?",
+    "context": "The Los Angeles Lakers won the game 123-109."
+  },
+  {
+    "question": "What was the final score of the Knicks vs Bucks game on December 25, 2023?",
+    "context": "The final score was Knicks 129, Bucks 122."
+  },
+  {
+    "question": "How many points did Tyrese Maxey score against the Indiana Pacers on November 12, 2023?",
+    "context": "Tyrese Maxey scored 50 points."
+  },
+  {
+    "question": "Which team won the Kings vs Warriors In-Season Tournament game on November 28, 2023, and what was the final score?",
+    "context": "The Sacramento Kings won 124-123."
+  },
+  {
+    "question": "How many points did Devin Booker score in the Suns' game against the Pacers on January 26, 2024?",
+    "context": "Devin Booker scored 62 points."
+  },
+  {
+    "question": "Which team won the Hornets vs Timberwolves game on January 22, 2024, and what was the score?",
+    "context": "The Charlotte Hornets won 128-125."
+  },
+  {
+    "question": "How many points did Jalen Brunson score in the Knicks' overtime game against the Spurs on March 29, 2024?",
+    "context": "Jalen Brunson scored 61 points."
+  },
+  {
+    "question": "What was the final score of the Nuggets vs Lakers playoff game on April 22, 2024?",
+    "context": "The final score was Nuggets 101, Lakers 99."
+  },
+  {
+    "question": "What was the final score of the Warriors vs Suns game on February 10, 2024?",
+    "context": "The final score was Warriors 113, Suns 112."
+  },
+  {
+    "question": "Who won the Pelicans vs Kings In-Season Tournament quarterfinal on December 4, 2023, and what was the score?",
+    "context": "The New Orleans Pelicans won 127-117."
+  },
+  {
+    "question": "Who won the Bucks vs Knicks In-Season Tournament quarterfinal on December 5, 2023, and what was the score?",
+    "context": "The Milwaukee Bucks won 146-122."
+  },
+  {
+    "question": "Which team won the 76ers vs Heat Play-In game on April 17, 2024, and what was the final score?",
+    "context": "The Philadelphia 76ers won 105-104."
+  },
+  {
+    "question": "Which team won Game 7 between the Cavaliers and Magic on May 5, 2024, and what was the final score?",
+    "context": "The Cleveland Cavaliers won 106-94."
+  },
+  {
+    "question": "Who won Game 7 between the Timberwolves and Nuggets on May 19, 2024, and what was the final score?",
+    "context": "The Minnesota Timberwolves won 98-90."
+  },
+  {
+    "question": "Who won the Lakers vs Pelicans Play-In game on April 16, 2024, and what was the final score?",
+    "context": "The Los Angeles Lakers won 110-106."
+  },
+  {
+    "question": "Who won the Mavericks vs Spurs game on October 25, 2023, and what was the final score?",
+    "context": "The Dallas Mavericks won 126-119."
+  },
+  {
+    "question": "What was the final score of the Knicks vs Bucks game on November 3, 2023?",
+    "context": "The final score was Bucks 110, Knicks 105."
+  },
+  {
+    "question": "Who was the leading scorer in the Timberwolves vs Warriors game on November 14, 2023, and how many points did he score?",
+    "context": "Karl-Anthony Towns led the Timberwolves with 33 points."
+  },
+  {
+    "question": "How many points did Jaime Jaquez Jr. score in the Heat vs 76ers game on December 25, 2023?",
+    "context": "Jaime Jaquez Jr. scored 31 points."
+  },
+  {
+    "question": "Who won the Thunder vs Heat game on January 10, 2024, and what was the score?",
+    "context": "The Oklahoma City Thunder won 128-120."
+  },
+  {
+    "question": "Who won the Lakers vs Pelicans In-Season Tournament semifinal on December 7, 2023, and what was the final score?",
+    "context": "The Los Angeles Lakers won 133-89."
+  },
+  {
+    "question": "What was the final score of the Pacers vs Bucks game on January 1, 2024?",
+    "context": "The final score was Pacers 122, Bucks 113."
+  },
+  {
+    "question": "How many points and assists did Tyrese Haliburton have in the Pacers vs Bucks game on January 3, 2024?",
+    "context": "Tyrese Haliburton had 31 points and 12 assists."
+  },
+  {
+    "question": "Which players led the Magic in scoring against the Hornets on November 26, 2023, and how many points did they score?",
+    "context": "Franz Wagner and Cole Anthony each scored 30 points."
+  },
+  {
+    "question": "Who won the Cavaliers vs 76ers game on March 29, 2024, and what was the final score?",
+    "context": "The Cleveland Cavaliers won 117-114."
+  },
+  {
+    "question": "How many points and assists did Damian Lillard record in the Bucks' win over the Suns on March 17, 2024?",
+    "context": "Damian Lillard had 31 points and 16 assists."
+  },
+  {
+    "question": "How many points and rebounds did Anthony Davis have in the Lakers' win over the Wizards on April 3, 2024?",
+    "context": "Anthony Davis had 35 points and 18 rebounds."
+  },
+  {
+    "question": "Who won Game 4 of the Eastern Conference Finals between the Celtics and Pacers on May 27, 2024, and what was the final score?",
+    "context": "The Boston Celtics won 105-102."
+  },
+  {
+    "question": "What was the final score of the Celtics vs Knicks game on October 25, 2023?",
+    "context": "The final score was Celtics 108, Knicks 104."
+  },
+  {
+    "question": "Who won the Thunder vs Bulls game on October 25, 2023, and what was the score?",
+    "context": "The Oklahoma City Thunder won 124-104."
+  },
+  {
+    "question": "Who won the Heat vs Pistons game on October 25, 2023, and what was the final score?",
+    "context": "The Miami Heat won 103-102."
+  },
+  {
+    "question": "How many points did Giannis Antetokounmpo score in the Bucks vs Pacers game on December 13, 2023?",
+    "context": "Giannis Antetokounmpo scored 64 points."
+  },
+  {
+    "question": "Who won the Cavaliers vs Warriors game on November 11, 2023, and what was the score?",
+    "context": "The Cleveland Cavaliers won 118-110."
+  },
+  {
+    "question": "Which team won the Pelicans vs Kings game on November 22, 2023, and what was the final score?",
+    "context": "The New Orleans Pelicans won 117-112."
+  },
+  {
+    "question": "What were Nikola Jokic's points, rebounds, and assists in the Nuggets' win over the Rockets on November 29, 2023?",
+    "context": "Nikola Jokic had 32 points, 10 rebounds, and 15 assists."
+  },
+  {
+    "question": "Who won the Lakers vs Suns In-Season Tournament quarterfinal on December 5, 2023, and what was the score?",
+    "context": "The Los Angeles Lakers won 106-103."
+  },
+  {
+    "question": "Who was the leading scorer in the Suns vs Jazz game on November 17, 2023, and how many points did he score?",
+    "context": "Kevin Durant led all scorers with 38 points."
+  },
+  {
+    "question": "Who won the Kings vs Timberwolves game on March 1, 2024, and what was the final score?",
+    "context": "The Sacramento Kings won 124-120 in overtime."
+  },
+  {
+    "question": "How many points did Austin Reaves score in the Lakers' 114-105 win over the Celtics on February 1, 2024?",
+    "context": "Austin Reaves scored 32 points."
+  },
+  {
+    "question": "Who won Game 5 of the 2024 NBA Finals between the Mavericks and Celtics on June 17, 2024, and what was the final score?",
+    "context": "The Boston Celtics won 106-88."
+  },
+   {
+    "question": "By how many did Boston win on November 1, 2023 vs the Pacers, and what was the score?",
+    "context": "The Celtics won by 51, 155–104."
+  },
+  {
+    "question": "Did Joel Embiid post a double-double in the 76ers’ October 29, 2023 win over Portland? If so, what was the line?",
+    "context": "Yes — 35 points and 15 rebounds (plus 7 assists and 6 blocks) in a 126–98 victory."
+  },
+  {
+    "question": "Who led all scorers in Nuggets vs Spurs on April 2, 2024, and how many points did he have?",
+    "context": "Nikola Jokic led the game with 42 points."
+  },
+  {
+    "question": "How many did Kevin Durant drop in the Suns’ January 21, 2024 win against the Pacers?",
+    "context": "Kevin Durant scored 40 points in a 117–110 win."
+  },
+  {
+    "question": "Which team took the L on February 23, 2024 (Bucks vs Timberwolves), and what was the final?",
+    "context": "The Timberwolves lost; Bucks 112, Timberwolves 107."
+  },
+  {
+    "question": "On January 27, 2024, who was the Knicks’ top scorer vs the Heat and how many did he score?",
+    "context": "Jalen Brunson led New York with 32 points in a 125–109 win."
+  },
+  {
+    "question": "What was the final score in that defensive slugfest on March 10, 2024 (76ers at Knicks)?",
+    "context": "76ers 79, Knicks 73."
+  },
+  {
+    "question": "Did Luka Dončić record a triple-double on March 11, 2024 vs the Bulls? Provide the numbers.",
+    "context": "Yes — 27 points, 14 assists, and 12 rebounds in a 127–92 win."
+  },
+  {
+    "question": "Did Jalen Brunson clear 40+ in Knicks vs Kings on March 16, 2024? If so, how many?",
+    "context": "Yes — Brunson scored 42 as the Knicks won 98–91."
+  },
+  {
+    "question": "How many 3-pointers did Stephen Curry make (and how many points) in Warriors vs 76ers on January 30, 2024?",
+    "context": "Curry hit 8 threes and scored 37 points; Warriors won 119–107."
+  },
+  {
+    "question": "Despite Giannis exiting hurt on April 9, 2024, who won Bucks vs Celtics and what was the final?",
+    "context": "Milwaukee won 104–91."
+  },
+  {
+    "question": "Who lost the In-Season Tournament matchup on November 24, 2023 between the Celtics and Magic, and by how much?",
+    "context": "The Celtics lost by 17, falling 96–113 to Orlando."
+  },
+  {
+    "question": "Which team lost the Spurs–Suns game on October 31, 2023, and what was the score?",
+    "context": "The Phoenix Suns lost; Spurs 115, Suns 114."
+  },
+  {
+    "question": "Did Victor Wembanyama score at least 35 points vs the Suns on November 2, 2023?",
+    "context": "Yes — he scored 38 in a 132-121 Spurs win."
+  },
+  {
+    "question": "Who handed Boston its first loss on November 6, 2023, and was it in overtime?",
+    "context": "The Minnesota Timberwolves won 114-109 in OT."
+  },
+  {
+    "question": "Did Shai Gilgeous-Alexander hit 40+ in the Thunder’s November 18, 2023 game at Golden State?",
+    "context": "Yes — SGA scored 40 as OKC won 130-123 in OT."
+  },
+  {
+    "question": "On December 2, 2023, who fell to the Kings — and did Nikola Jokic record a triple-double?",
+    "context": "The Nuggets lost 123-117; Jokic had 36 points, 13 rebounds, and 14 assists."
+  },
+  {
+    "question": "Who advanced from the Bucks–Pacers In-Season Tournament semifinal on December 7, 2023, and what was the final?",
+    "context": "Indiana advanced with a 128-119 win."
+  },
+  {
+    "question": "In the 76ers vs Nuggets showdown on January 16, 2024, what were Joel Embiid’s points and assists?",
+    "context": "Embiid posted 41 points and 10 assists in a 126-121 76ers win."
+  },
+  {
+    "question": "Karl-Anthony Towns erupted on January 22, 2024 — did Minnesota win that game?",
+    "context": "No — despite Towns scoring 62, the Hornets beat the Timberwolves 128-125."
+  },
+  {
+    "question": "Who took Game 1 of Knicks–76ers on April 20, 2024, and what was the score?",
+    "context": "The New York Knicks won 111-104."
+  },
+  {
+    "question": "Did Joel Embiid hit 50+ in Game 3 on April 25, 2024, and what was the result?",
+    "context": "Yes — 50 points as the 76ers beat the Knicks 125-114."
+  },
+  {
+    "question": "Who won Mavericks–Thunder Game 6 on May 18, 2024?",
+    "context": "Dallas won 117-116 to take the series."
+  },
+  {
+    "question": "Who hit the series-clinching game-winner in Nuggets–Lakers on April 29, 2024, and what was the final?",
+    "context": "Jamal Murray; Nuggets 108-106."
+  },
+  {
+    "question": "In Cavaliers–Magic Game 6 (May 3, 2024), who scored 50 — and did his team win?",
+    "context": "Donovan Mitchell scored 50, but Cleveland lost 103-96."
+  },
+  {
+    "question": "Did Anthony Edwards reach 40 and complete a sweep in Wolves–Suns Game 4 on April 28, 2024?",
+    "context": "Yes — he had 40 as Minnesota won 122-116 to sweep 4-0."
+  },
+  {
+    "question": "Who hit the go-ahead basket in Spurs at Suns on October 31, 2023, and how much time was left?",
+    "context": "Keldon Johnson made the game-winning layup with 1.2 seconds remaining in a 115–114 Spurs victory."
+  },
+  {
+    "question": "Did Victor Wembanyama record a double-double against Phoenix on November 2, 2023? Include points and rebounds.",
+    "context": "Yes — 38 points and 10 rebounds as the Spurs beat the Suns 132–121."
+  },
+  {
+    "question": "In the Celtics–Timberwolves game on November 6, 2023, who led Minnesota on the glass and with how many boards?",
+    "context": "Rudy Gobert grabbed a team-high 12 rebounds in a 114–109 OT win."
+  },
+  {
+    "question": "Did Chet Holmgren score at least 35 points vs Golden State on November 18, 2023, and what was the result?",
+    "context": "Yes — Holmgren scored 36 as the Thunder defeated the Warriors 130–123 in OT."
+  },
+  {
+    "question": "How many assists did Tyrese Haliburton dish in the Pacers’ In-Season Tournament semifinal vs Milwaukee on December 7, 2023?",
+    "context": "Haliburton recorded 15 assists (with 27 points) in a 128–119 win."
+  },
+  {
+    "question": "Against Denver on December 2, 2023, what were De’Aaron Fox’s points and assists for Sacramento?",
+    "context": "Fox posted 26 points and a career-high 16 assists as the Kings won 123–117."
+  },
+  {
+    "question": "On January 16, 2024, how many rebounds did Nikola Jokić pull down vs Philadelphia?",
+    "context": "Jokić had 19 rebounds in a 126–121 76ers win."
+  },
+  {
+    "question": "Karl-Anthony Towns erupted on January 22, 2024 vs Charlotte — how many first-half points did he score, and did Minnesota win?",
+    "context": "He scored 44 in the first half (62 total), but the Timberwolves lost 128–125."
+  },
+  {
+    "question": "What was the margin of victory in Minnesota’s November 14, 2023 win at Golden State?",
+    "context": "Three points — the Timberwolves beat the Warriors 104–101."
+  },
+  {
+    "question": "On January 3, 2024 vs Milwaukee, did Tyrese Haliburton notch a 30+ point double-double? Provide the line.",
+    "context": "Yes — 31 points and 12 assists as the Pacers won 142–130."
+  },
+  {
+    "question": "Who led the Knicks in scoring on Opening Night (October 25, 2023) vs Boston, and how many points did he have?",
+    "context": "Immanuel Quickley led New York with 24 points in a 108–104 loss."
+  },
+  {
+    "question": "Did Luka Dončić record a triple-double in Mavericks vs Spurs on October 25, 2023? If so, what was his line?",
+    "context": "Yes — 33 points, 14 rebounds and 10 assists in a 126–119 Dallas win."
+  },
+  {
+    "question": "Who won the Knicks vs Bucks game on November 3, 2023, and what was the final score?",
+    "context": "The Milwaukee Bucks won 110–105."
+  },
+  {
+    "question": "How many points did Shai Gilgeous-Alexander score in the Thunder’s 124–104 win over the Bulls on October 25, 2023?",
+    "context": "Shai Gilgeous-Alexander scored 31 points."
+  },
+  {
+    "question": "Which team lost on October 25, 2023 between the Celtics and Knicks, and by how many?",
+    "context": "The New York Knicks lost by 4; Boston won 108–104."
+  },
+  {
+    "question": "On January 22, 2024, how many points did Joel Embiid score in the 76ers’ win over the Spurs?",
+    "context": "Joel Embiid scored 70 points in a 133–123 victory."
+  },
+  {
+    "question": "Did Karl-Anthony Towns reach 60+ points on January 22, 2024 vs the Hornets, and did Minnesota win?",
+    "context": "Yes — 62 points, but the Timberwolves lost 128–125."
+  },
+  {
+    "question": "Against the Pacers on December 13, 2023, did Giannis Antetokounmpo score at least 60? How many?",
+    "context": "Yes — Giannis scored 64 as the Bucks won 140–126."
+  },
+  {
+    "question": "How many points did Austin Reaves have when the Lakers beat the Celtics on February 1, 2024, and what was the score?",
+    "context": "Austin Reaves scored 32 points in a 114–105 win."
+  },
+  {
+    "question": "What was the final score of the low-scoring 76ers vs Knicks game on March 10, 2024?",
+    "context": "The 76ers won 79–73."
+  },
+  {
+    "question": "Who won Cavaliers vs 76ers on March 29, 2024, and what was the score?",
+    "context": "The Cleveland Cavaliers won 117–114."
+  },
+  {
+    "question": "Did Giannis Antetokounmpo post a double-double against the Timberwolves on February 23, 2024? Include points and rebounds.",
+    "context": "Yes — 33 points and 13 rebounds in a 112–107 Bucks win."
+  },
+  {
+    "question": "In Nuggets vs Lakers on April 22, 2024, did Nikola Jokić record a triple-double? Provide the numbers.",
+    "context": "Yes — 27 points, 20 rebounds and 10 assists in a 101–99 Denver win."
+  },
+  {
+    "question": "For Knicks vs 76ers on April 20, 2024, who led New York in scoring and how many did he have?",
+    "context": "Jalen Brunson and Josh Hart tied for the team lead with 22 points each in a 111–104 win."
+  },
+  {
+    "question": "Who won the Pelicans vs Kings matchup on November 22, 2023, and what was the final?",
+    "context": "The New Orleans Pelicans won 117–112."
+  },
+  {
+    "question": "On November 1, 2023, which NBA team won by 50+ and what was the score?",
+    "context": "The Boston Celtics won 155–104 over the Pacers (margin 51)."
+  },
+  {
+    "question": "On January 22, 2024, name the players who scored 60+ points across the league.",
+    "context": "Joel Embiid scored 70 for the 76ers and Karl-Anthony Towns scored 62 for the Timberwolves."
+  },
+  {
+    "question": "Who recorded at least 30 points and 15 assists on March 17, 2024?",
+    "context": "Damian Lillard had 31 points and 16 assists as the Bucks beat the Suns 140–129."
+  },
+  {
+    "question": "Which player posted a triple-double (points/rebounds/assists) on March 11, 2024, and what was the line?",
+    "context": "Luka Dončić had 27 points, 12 rebounds, and 14 assists in the Mavericks’ 127–92 win over the Bulls."
+  },
+  {
+    "question": "Did anyone have a 30+ point triple-double on October 25, 2023?",
+    "context": "Yes — Luka Dončić recorded 33 points, 14 rebounds, and 10 assists as the Mavericks beat the Spurs 126–119."
+  },
+  {
+    "question": "Who scored 40+ in Thunder–Warriors on November 18, 2023, and what was the result?",
+    "context": "Shai Gilgeous-Alexander scored 40; the Thunder won 130–123 in OT."
+  },
+  {
+    "question": "Did any Knick reach 40+ points on March 16, 2024, and did New York win?",
+    "context": "Yes — Jalen Brunson scored 42 and the Knicks beat the Kings 98–91."
+  },
+  {
+    "question": "On February 23, 2024, did Giannis Antetokounmpo put up at least 30 points and 10 rebounds, and what was the outcome?",
+    "context": "Yes — 33 points and 13 rebounds in a 112–107 Bucks win over the Timberwolves."
+  },
+  {
+    "question": "In Lakers–Nuggets on April 22, 2024 (Game 2), was there a triple-double? Provide the player and numbers.",
+    "context": "Yes — Nikola Jokić had 27 points, 20 rebounds, and 10 assists in a 101–99 Nuggets win."
+  },
+  {
+    "question": "During the In-Season Tournament semifinal on December 7, 2023, did Tyrese Haliburton record at least 25 points and 15 assists?",
+    "context": "Yes — Haliburton had 27 points and 15 assists as the Pacers beat the Bucks 128–119."
+  },
+  {
+    "question": "Who tallied at least 35 points and 15 rebounds on April 3, 2024, and what was the final score?",
+    "context": "Anthony Davis had 35 points and 18 rebounds as the Lakers beat the Wizards 125–120."
+  },
+  {
+    "question": "Which team held their opponent under 75 points on March 10, 2024, and what was the score?",
+    "context": "The 76ers beat the Knicks 79–73."
+  },
+   {
+    "question": "On Oct 25, 2023, did anyone post a 30+ point triple-double? Name the player and give the line.",
+    "context": "Yes — Luka Dončić (33 points, 14 rebounds, 10 assists) in Mavericks 126–119 over the Spurs."
+  },
+  {
+    "question": "Who crossed the 60-point mark on Dec 13, 2023, and what was the game result?",
+    "context": "Giannis Antetokounmpo scored 64 as the Bucks beat the Pacers 140–126."
+  },
+  {
+    "question": "On Jan 22, 2024, list all players who scored 60+ across the league.",
+    "context": "Joel Embiid had 70 (76ers 133–123 Spurs) and Karl-Anthony Towns had 62 (Hornets 128–125 Timberwolves)."
+  },
+  {
+    "question": "Did anyone hand out ≥15 assists on Mar 17, 2024? Provide player, assists, and the final score.",
+    "context": "Damian Lillard dished 16 in Bucks 140–129 over the Suns."
+  },
+  {
+    "question": "Mavericks at Bulls on Mar 11, 2024 — was there a triple-double? Give the P/R/A line.",
+    "context": "Yes — Luka Dončić logged 27 points, 14 assists and 12 rebounds in a 127–92 Dallas win."
+  },
+  {
+    "question": "Nuggets vs Lakers on Apr 22, 2024 (Playoffs, Game 2): did any player record a triple-double? Include the numbers.",
+    "context": "Nikola Jokić posted 27 points, 20 rebounds and 10 assists in Denver’s 101–99 win."
+  },
+  {
+    "question": "Was there a 60+ point game on Feb 3, 2024? Who did it and did his team win?",
+    "context": "Stephen Curry scored 60, but the Warriors lost 141–134 to the Hawks."
+  },
+  {
+    "question": "Thunder vs Warriors on Nov 18, 2023 — did any player score 40+? Also provide the winner and score.",
+    "context": "Shai Gilgeous-Alexander had 40; OKC won 130–123."
+  },
+  {
+    "question": "Knicks at Kings on Mar 16, 2024: did New York have a 40-point scorer, and did they win?",
+    "context": "Yes — Jalen Brunson scored 42 and the Knicks won 98–91."
+  },
+  {
+    "question": "On Jan 3, 2024 against Milwaukee, did Tyrese Haliburton record at least 30 points and 10 assists? Add the final score.",
+    "context": "Yes — 31 points and 12 assists as the Pacers beat the Bucks 142–130."
+  },
+  {
+    "question": "Did anyone post 30+ points with 15+ rebounds on Apr 3, 2024? Include player and game result.",
+    "context": "Anthony Davis had 35 points and 18 rebounds in the Lakers’ 125–120 win over the Wizards."
+  },
+  {
+    "question": "New Year’s Eve 2024 (Dec 31): did any player hit 40+ points in Thunder vs Timberwolves? Who and what was the score?",
+    "context": "Shai Gilgeous-Alexander scored 40; the Thunder beat the Timberwolves 113–105."
+  },
+  {
+    "question": "Which team put up 150+ points on Nov 1, 2023, and what was the final?",
+    "context": "The Boston Celtics won 155–104 over the Pacers."
+  },
+  {
+    "question": "On December 13, 2023, did anyone put up 60+ points and 10+ rebounds?",
+    "context": "Giannis Antetokounmpo had 64 points and 14 rebounds as the Bucks beat the Pacers 140–126."
+  },
+  {
+    "question": "January 22, 2024 featured two 60+ scoring games — who did it, and did their teams win?",
+    "context": "Joel Embiid scored 70 in the 76ers’ 133–123 win over the Spurs, while Karl-Anthony Towns had 62 in the Timberwolves’ 125–128 loss to the Hornets."
+  },
+  {
+    "question": "Was there a 30+ points, 15+ assists performance on November 29, 2023?",
+    "context": "Yes—Nikola Jokic posted 32 points, 15 assists, and 10 rebounds in the Nuggets’ 134–124 win over the Rockets."
+  },
+  {
+    "question": "Who logged at least 30 points and 15 assists in Bucks vs. Suns on March 17, 2024?",
+    "context": "Damian Lillard had 31 points and 16 assists in Milwaukee’s 140–129 victory over Phoenix."
+  },
+  {
+    "question": "Name the player with a 25/20/10 triple-double in Game 2 vs. the Lakers on April 22, 2024.",
+    "context": "Nikola Jokic recorded 27 points, 20 rebounds, and 10 assists as the Nuggets edged the Lakers 101–99."
+  },
+  {
+    "question": "Did Shai Gilgeous-Alexander score 40+ on November 18, 2023 against Golden State, and what was the outcome?",
+    "context": "Yes—SGA scored 40 points and the Thunder beat the Warriors 130–123 in OT."
+  },
+  {
+    "question": "Against the Kings on March 16, 2024, did Jalen Brunson crack 40 points?",
+    "context": "Yes—Brunson finished with 42 points in the Knicks’ 98–91 win."
+  },
+  {
+    "question": "In Clippers–Suns on April 9, 2024, who recorded a triple-double (points/rebounds/assists)?",
+    "context": "Russell Westbrook tallied 16 points, 15 rebounds, and 15 assists in a 105–92 Clippers win."
+  },
+  {
+    "question": "Bucks at Pacers on January 3, 2024 — which Pacer had 30+ points and 12+ assists?",
+    "context": "Tyrese Haliburton posted 31 points and 12 assists in Indiana’s 142–130 victory."
+  },
+  {
+    "question": "Mavericks vs. Bulls on March 11, 2024 — did Luka notch a triple-double with at least 12 assists?",
+    "context": "Yes—Luka Doncic had 27 points, 14 rebounds, and 12 assists in Dallas’ 127–92 win."
+  },
+  {
+    "question": "Game 1 on April 20, 2024 (76ers at Knicks): which Knick logged a 20+ point, 10+ rebound double-double?",
+    "context": "Josh Hart had 22 points and 13 rebounds as New York won 111–104."
+  },
+  {
+    "question": "On Christmas Day 2023, did any Heat player score 30+ vs. Philadelphia?",
+    "context": "Jaime Jaquez Jr. scored 31 points as the Heat defeated the 76ers 119–113."
+  },
+  {
+    "question": "On Oct 25, 2023 (DAL–SAS), did anyone record a 30-point triple-double?",
+    "context": "Yes — Luka Dončić posted 33 PTS, 14 REB, 10 AST in the Mavericks’ 126–119 win."
+  },
+  {
+    "question": "Which team put up 150+ on Nov 1, 2023, and by how much did they win?",
+    "context": "Boston scored 155 and beat Indiana 155–104, a 51-point margin."
+  },
+  {
+    "question": "Hornets @ Timberwolves on Jan 22, 2024 — which Hornet logged 10+ assists, and how many points did he score?",
+    "context": "LaMelo Ball had 13 AST and 18 PTS as Charlotte upset Minnesota 128–125."
+  },
+  {
+    "question": "Mar 10, 2024 (PHI–NYK): was the game’s leading scorer held under 20 points? Name him.",
+    "context": "Yes — Jalen Brunson led all scorers with 19; the 76ers won 79–73."
+  },
+  {
+    "question": "LAL @ WSH on Apr 3, 2024 — did any Laker post 30+ points and 15+ rebounds?",
+    "context": "Anthony Davis put up 35 PTS and 18 REB in a 125–120 Lakers win."
+  },
+  {
+    "question": "Was there a 60-point game on Feb 3, 2024, and did that player’s team win?",
+    "context": "Stephen Curry scored 60, but Golden State lost 141–134 (OT) to Atlanta."
+  },
+  {
+    "question": "On Jan 3, 2024 (MIL–IND), did anyone hit at least 30 points with 12+ assists?",
+    "context": "Tyrese Haliburton delivered 31 PTS and 12 AST as the Pacers won 142–130."
+  },
+  {
+    "question": "Who recorded a 30+ point, 10+ rebound double-double on Feb 23, 2024 (MIL–MIN), and what was the result?",
+    "context": "Giannis Antetokounmpo had 33 PTS and 13 REB in the Bucks’ 112–107 victory."
+  },
+  {
+    "question": "Thunder–Warriors on Nov 18, 2023 — did any player reach 40+ points? Include the winner.",
+    "context": "Shai Gilgeous-Alexander scored 40; OKC beat Golden State 130–123 (OT)."
+  },
+  {
+    "question": "Playoffs, Apr 22, 2024 (LAL–DEN Game 2): was there a 25/20/10 line?",
+    "context": "Yes — Nikola Jokić finished with 27 PTS, 20 REB, 10 AST as Denver edged L.A. 101–99."
+  },
+  {
+    "question": "Did Miami have a 30+ point scorer on Dec 25, 2023 vs. Philadelphia, and did they win?",
+    "context": "Yes — Jaime Jaquez Jr. scored 31, and the Heat won 119–113."
+  },
+  {
+    "question": "On Jan 30, 2024 (PHI–GSW), did any player score 35+ points and was he on the winning team?",
+    "context": "Stephen Curry had 37 PTS and the Warriors won 119–107."
+  }
+]

@@ -1,0 +1,25 @@
+<div class="app-container">
+  <h1> OKC NBA Stats Assistant</h1>
+  <div class="chat-container">
+    <div class="messages">
+      <div *ngFor="let msg of messages" [ngClass]="msg.sender">
+        {{ msg.text }}
+      </div>
+      <div *ngIf="isLoading" class="bot loading">
+        <span class="loading-dots">Thinking</span>
+      </div>
+    </div>
+    <form (ngSubmit)="sendMessage()" class="input-area">
+      <input 
+        [(ngModel)]="userInput" 
+        name="userInput" 
+        placeholder="Ask me about NBA stats, games, or players..." 
+        autocomplete="off"
+        [disabled]="isLoading"
+      />
+      <button type="submit" [disabled]="!userInput.trim() || isLoading">
+        {{ isLoading ? 'Sending...' : 'Send' }}
+      </button>
+    </form>
+  </div>
+</div>
